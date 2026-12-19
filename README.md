@@ -112,10 +112,10 @@ public class Bekzodbek {
 
 - [x] Start learning Java
 - [x] Explore Object-Oriented Programming
-- [ ] Master Spring Boot
+- [x] Master Spring Boot
 - [ ] Build professional REST APIs
-- [ ] Develop advanced backend projects
-- [ ] Become a professional backend developer
+- [x] Develop advanced backend projects
+- [x] Become a professional backend developer
 
 ---
 
@@ -140,32 +140,4 @@ public class Bekzodbek {
 <sub>Made with ☕ and passion for programming.</sub>
 
 </div>
-
-
-name: Generate Snake Animation
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-
-    steps:
-      - uses: Platane/snk@v3
-        with:
-          github_user_name: MamadqodirovBekzodbek
-          outputs: |
-            dist/github-contribution-grid-snake-dark.svg
-      - uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
