@@ -1,68 +1,63 @@
 
-<!-- ================================= -->
-<!--       BEKZODBEK UNIVERSE          -->
-<!-- ================================= -->
+<!-- ========================================= -->
+<!--         BEKZODBEK DEVELOPER OS            -->
+<!-- ========================================= -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,35:052e2b,70:064e3b,100:00ff99&text=BEKZODBEK&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=EXPLORING%20THE%20UNIVERSE%20OF%20CODE&descSize=16&descAlignY=58&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=120&color=0:020805,50:064e3b,100:00cc88&text=BEKZODBEK%20OS&fontColor=ffffff&fontSize=45&fontAlignY=50&animation=fadeIn" width="100%"/>
 
-<a href="https://github.com/MamadqodirovBekzodbek">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2500&pause=900&color=00FF99&center=true&vCenter=true&width=650&lines=HELLO%2C+WORLD!;JAVA+BACKEND+DEVELOPER;SPRING+BOOT+ENTHUSIAST;WELCOME+TO+MY+UNIVERSE+%F0%9F%8C%8C" />
-</a>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=MamadqodirovBekzodbek&style=for-the-badge&color=00a878&label=PROFILE+VISITORS"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2500&pause=900&color=00FF99&center=true&vCenter=true&width=600&lines=DEVELOPER+DASHBOARD+%5BONLINE%5D;JAVA+BACKEND+DEVELOPER;SPRING+BOOT+ENTHUSIAST;WELCOME+TO+MY+WORKSPACE"/>
 
 </div>
 
----
-
-<!-- MAIN UNIVERSE GRID -->
-
 <table width="100%">
+<tr>
+<td colspan="3" align="center">
+
+`SYSTEM: ONLINE` &nbsp; `VERSION: 2.0` &nbsp; `USER: BEKZODBEK`
+
+</td>
+</tr>
 <tr>
 <td width="33%" align="center">
 
-### 🪐 DEVELOPER
+### 👨‍💻 PROFILE
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="180"/>
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%"/>
 
-**Backend Developer**
+**Bekzodbek**
+
+Backend Developer
 
 Java enthusiast
-
-Building the future.
 
 </td>
 <td width="34%" align="center">
 
-### 👨‍🚀 MISSION CONTROL
+### 🖥️ LIVE WORKSPACE
 
 ```text
-NAME: BEKZODBEK
-ROLE: BACKEND DEV
-LANG: JAVA
-FRAMEWORK: SPRING
-DATABASE: POSTGRESQL
-STATUS: LEARNING
+> booting developer.exe
+
+[OK] Java
+[OK] Spring Boot
+[OK] PostgreSQL
+[OK] Git
+
+SYSTEM READY.
 ```
 
 </td>
 <td width="33%" align="center">
 
-### 🌌 UNIVERSE STATUS
+### ⚡ SYSTEM STATUS
 
-<img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="180"/>
+<img src="https://img.shields.io/badge/STATUS-ONLINE-00ff99?style=for-the-badge&logo=github&logoColor=black"/>
 
-**SYSTEM ONLINE**
+<img src="https://img.shields.io/badge/FOCUS-BACKEND-064e3b?style=for-the-badge"/>
 
-Coffee: ☕ ON
-
-Motivation: ∞
-
-Bugs: UNKNOWN
+<img src="https://img.shields.io/badge/MODE-LEARNING-00aa77?style=for-the-badge"/>
 
 </td>
 </tr>
@@ -70,121 +65,53 @@ Bugs: UNKNOWN
 
 ---
 
-## 🧬 01 — ABOUT THE DEVELOPER
+## 01 / TECHNOLOGY CONTROL CENTER
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,postgres,hibernate,maven,git,github,idea&theme=dark"/>
+
+</div>
 
 <table width="100%">
 <tr>
-<td width="60%">
+<td width="50%">
+
+### ☕ JAVA DEVELOPER
 
 ```java
 public class Developer {
 
     String name = "Bekzodbek";
     String role = "Backend Developer";
-    String language = "Java";
 
-    String[] interests = {
-        "Software Engineering",
-        "Backend Development",
-        "Databases",
-        "Problem Solving"
-    };
-
-    void start() {
+    public void start() {
         System.out.println(
-            "Never stop learning!"
+            "Building something great!"
         );
     }
 }
 ```
 
 </td>
-<td width="40%" align="center">
+<td width="50%">
 
-<img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="100%"/>
-
-**THINK · CODE · CREATE**
-
-</td>
-</tr>
-</table>
-
----
-
-## ⚡ 02 — TECHNOLOGY GALAXY
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,maven,git,github,idea&theme=dark"/>
-
-<br/><br/>
-
-| CATEGORY | TECHNOLOGY |
-|:---|:---|
-| Language | Java |
-| Framework | Spring Boot |
-| ORM | Hibernate / JPA |
-| Database | PostgreSQL |
-| Build Tool | Maven |
-| IDE | IntelliJ IDEA |
-| Version Control | Git / GitHub |
-
-</div>
-
----
-
-## 🛰️ 03 — PROJECTS FROM MY GALAXY
-
-<table width="100%">
-<tr>
-<td width="50%" align="center">
-
-### 🎬 CINEMA BOT
-
-<img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="150"/>
-
-Java · Telegram Bot · PostgreSQL
-
-[Explore Projects](https://github.com/MamadqodirovBekzbek?tab=repositories)
-
-</td>
-<td width="50%" align="center">
-
-### 🌐 BACKEND SYSTEMS
-
-<img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="150"/>
-
-Java · Spring Boot · REST API
-
-[Explore Projects](https://github.com/MamadqodirovBekzbek?tab=repositories)
-
-</td>
-</tr>
-</table>
-
----
-
-## 💻 04 — TERMINAL ACCESS
-
-<table width="100%">
-<tr>
-<td>
+### 💻 TERMINAL
 
 ```bash
-bekzodbek@universe:~$ java --version
+$ whoami
+bekzodbek
 
+$ java --version
 Java 21
 
-bekzodbek@universe:~$ git status
-
+$ git status
 On branch main
-Working tree: clean
 
-bekzodbek@universe:~$ echo "Keep building!"
+$ echo "Keep coding!"
+Keep coding!
 
-Keep building!
-
-bekzodbek@universe:~$ _
+$ _
 ```
 
 </td>
@@ -193,61 +120,109 @@ bekzodbek@universe:~$ _
 
 ---
 
-## 😂 05 — DEVELOPER FUN ZONE
+## 02 / PROJECT CONTROL
 
-<div align="center">
+<table width="100%">
+<tr>
+<td width="50%" align="center">
 
-### WHEN THE CODE FINALLY WORKS
+### 🎬 TELEGRAM BOT
 
-<img src="https://media.giphy.com/media/111ebonMs90YLu/giphy.gif" width="230"/>
+<img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="180"/>
 
-### WHEN THERE IS ONE MORE BUG
+Java · PostgreSQL · Telegram API
 
-<img src="https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif" width="230"/>
+[VIEW REPOSITORIES](https://github.com/MamadqodirovBekzodbek?tab=repositories)
 
-### DEVELOPER DAILY ROUTINE
+</td>
+<td width="50%" align="center">
 
-<img src="https://media.giphy.com/media/26BRuo6sLetdllPAQ/giphy.gif" width="230"/>
+### 🌐 SPRING BOOT
 
-</div>
+<img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="180"/>
+
+REST API · Hibernate · Java
+
+[VIEW REPOSITORIES](https://github.com/MamadqodirovBekzodbek?tab=repositories)
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 06 — GITHUB STATISTICS
+## 03 / GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MamadqodirovBekzodbek&show_icons=true&hide_border=true&bg_color=020617&title_color=00ff99&icon_color=00ff99&text_color=ffffff"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MamadqodirovBekzodbek&show_icons=true&hide_border=true&bg_color=050D09&title_color=00FF99&icon_color=00FF99&text_color=FFFFFF"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MamadqodirovBekzodbek&layout=compact&hide_border=true&bg_color=020617&title_color=00ff99&text_color=ffffff"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MamadqodirovBekzodbek&layout=compact&hide_border=true&bg_color=050D09&title_color=00FF99&text_color=FFFFFF"/>
 
 <br/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=MamadqodirovBekzodbek&theme=dark&hide_border=true&background=020617&ring=00ff99&fire=00ff99&currStreakLabel=00ff99"/>
+<img width="90%" src="https://streak-stats.demolab.com?user=MamadqodirovBekzodbek&theme=dark&hide_border=true&background=050D09&ring=00FF99&fire=00FF99&currStreakLabel=00FF99"/>
 
 </div>
 
 ---
 
-## 🌠 07 — CONTRIBUTION UNIVERSE
+## 04 / CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MamadqodirovBekzodbek&bg_color=020617&color=00ff99&line=00ff99&point=ffffff&area=true&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MamadqodirovBekzodbek&bg_color=050D09&color=00FF99&line=00FF99&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 
 </div>
 
 ---
 
-## ☕ 08 — DEVELOPER PHILOSOPHY
+## 05 / DEVELOPER FUN ZONE
+
+<table width="100%">
+<tr>
+<td width="50%" align="center">
+
+### WHEN CODE WORKS
+
+<img src="https://media.giphy.com/media/111ebonMs90YLu/giphy.gif" width="100%"/>
+
+</td>
+<td width="50%" align="center">
+
+### WHEN CODE BREAKS
+
+<img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="100%"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+### DEBUGGING MODE
+
+<img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="100%"/>
+
+</td>
+<td width="50%" align="center">
+
+### COFFEE MODE
+
+<img src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" width="100%"/>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 06 / DEVELOPER PHILOSOPHY
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=600&lines=Eat();+Sleep();+Code();+Debug();+Repeat();;404+%3A+Motivation+Not+Found%3F;No+problem.+Keep+coding!" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2500&pause=1000&color=00FF99&center=true&vCenter=true&width=600&lines=Eat();+Sleep();+Code();+Debug();+Repeat();;while(alive)+%7B+keepLearning();+%7D;404%3A+Motivation+Not+Found"/>
 
-<br/>
-
-**"First, solve the problem. Then, write the code."**
+**"Code is not just a skill. It's a way of thinking."**
 
 </div>
 
@@ -255,10 +230,8 @@ bekzodbek@universe:~$ _
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:00ff99,50:064e3b,100:020617&animation=twinkling"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:00cc88,50:064e3b,100:020805"/>
 
-### END OF TRANSMISSION
-
-`BEKZODBEK.exe` · `JAVA BACKEND DEVELOPER` · `2026`
+`BEKZODBEK OS` &nbsp; | &nbsp; `JAVA BACKEND DEVELOPER` &nbsp; | &nbsp; `2026`
 
 </div>
