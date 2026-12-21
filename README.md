@@ -1,57 +1,56 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:003D2B,100:00FF99&height=190&section=header&text=BEKZODBEK&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=BACKEND%20DEVELOPER&descAlignY=58&descSize=17"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:001A12,50:00A86B,100:001A12&text=BEKZODBEK&fontColor=FFFFFF&fontSize=60&animation=fadeIn&stroke=00FF99&strokeWidth=2"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=900&color=00FF99&center=true&vCenter=true&width=500&lines=Java+Backend+Developer;Spring+Boot+Enthusiast;Coffee+%2B+Code+%3D+Life;Turning+ideas+into+reality."/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2000&pause=700&color=00FF99&center=true&vCenter=true&width=550&lines=Hello%2C+World!;Java+Backend+Developer;Spring+Boot+Enthusiast;System.out.println(%22Keep+Coding%22);"/>
 
 <br/>
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="340"/>
+<img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="350"/>
 
 </div>
 
 ---
 
-## `whoami`
+<div align="center">
 
-```yaml
-name: Bekzodbek Mamadqodirov
-username: MamadqodirovBekzodbek
-role: Backend Developer
-main_language: Java
-framework: Spring Boot
-database: PostgreSQL
-currently: Learning and building projects
+### `01 / ABOUT THE DEVELOPER`
+
+**Not just writing code. Building possibilities.**
+
+</div>
+
+```bash
+$ whoami
+
+Bekzodbek Mamadqodirov
+Backend Developer
+Java | Spring Boot | PostgreSQL
+
+$ current_mission
+Building projects.
+Learning backend architecture.
+Improving every day.
 ```
 
-## `tech_stack`
-
 <div align="center">
+
+### `02 / MY ARSENAL`
 
 <img src="https://skillicons.dev/icons?i=java,spring,postgres,hibernate,maven,git,github,idea&theme=dark"/>
 
-</div>
+### `03 / DEVELOPER ENERGY`
 
-## `developer_mode.exe`
+<img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="280"/>
 
-<div align="center">
+**Coffee loaded. IDE opened. Bugs detected.** ☕
 
-<img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="300"/>
+### `04 / GITHUB DATA`
 
-**Eat. Sleep. Code. Debug. Repeat.**
+<img src="https://github-readme-stats.vercel.app/api?username=MamadqodirovBekzodbek&show_icons=true&hide_border=true&bg_color=000D09&title_color=00FF99&icon_color=00FF99&text_color=FFFFFF"/>
 
-</div>
-
-## `github_analytics`
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MamadqodirovBekzodbek&show_icons=true&hide_border=true&bg_color=050505&title_color=00FF99&icon_color=00FF99&text_color=FFFFFF"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MamadqodirovBekzodbek&layout=compact&hide_border=true&bg_color=050505&title_color=00FF99&text_color=FFFFFF"/>
-
-<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=MamadqodirovBekzodbek&theme=dark&hide_border=true&background=050505&ring=00FF99&fire=00FF99&currStreakLabel=00FF99"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MamadqodirovBekzodbek&layout=compact&hide_border=true&bg_color=000D09&title_color=00FF99&text_color=FFFFFF"/>
 
 </div>
 
@@ -59,13 +58,12 @@ currently: Learning and building projects
 
 <div align="center">
 
-### `SYSTEM STATUS: ONLINE`
-
 ```text
-> Building something meaningful...
-> Error 404: LIMIT NOT FOUND
+[ STATUS ] ONLINE
+[ MODE   ] BUILDING
+[ LIMIT  ] NONE
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF99,50:003D2B,100:050505&height=100&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001A12,50:00A86B,100:001A12&height=120&section=footer&animation=fadeIn"/>
 
 </div>
