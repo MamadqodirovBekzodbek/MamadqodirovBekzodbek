@@ -1,94 +1,91 @@
-<!--
-    ELITE ENGINEER
-    GitHub Profile README
-    Author: Bekzodbek Mamadqodirov
--->
+# 👋 Hello, World! I'm Bekzodbek
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:171717,100:343434&height=190&section=header&text=BEKZODBEK&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=BACKEND%20DEVELOPER&descAlignY=58&descSize=15&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:202020,100:404040&height=200&section=header&text=Bekzodbek%20Mamadqodirov&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BACKEND%20DEVELOPER&descAlignY=58&descSize=16"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Backend+Developer;Java+%26+Spring+Boot;Building+Something+Great;Code.+Learn.+Build.+Repeat."/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3500&pause=1000&color=C0C0C0&center=true&vCenter=true&width=550&lines=Java+Backend+Developer;Spring+Boot+Enthusiast;Building+Reliable+Backend+Systems;Code.+Discipline.+Consistency."/>
+**Backend Developer | Java Enthusiast**
 
-<br/><br/>
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/MamadqodirovBekzodbek)
-[![Telegram](https://img.shields.io/badge/Telegram-000000?style=flat-square&logo=telegram&logoColor=white)](https://t.me/mamadqodirovv)
-[![Instagram](https://img.shields.io/badge/Instagram-000000?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/mamadqodirovv)
-[![Gmail](https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=white)](mailto:mamadqodirovvroot@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-@mamadqodirovv-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/mamadqodirovv)
+[![Instagram](https://img.shields.io/badge/Instagram-@mamadqodirovv-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mamadqodirovv)
+[![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mamadqodirovvroot@gmail.com)
 
 </div>
 
 ---
 
-## 01. ABOUT ME
+## 🧑‍💻 About Me
 
 ```java
-public class Developer {
+public class Bekzodbek {
 
-    private final String name = "Bekzodbek Mamadqodirov";
-    private final String role = "Backend Developer";
-    private final String primaryLanguage = "Java";
+    String name = "Bekzodbek Mamadqodirov";
+    String role = "Backend Developer";
+    String language = "Java";
 
-    private final String[] technologies = {
+    String[] technologies = {
         "Spring Boot",
         "PostgreSQL",
         "Hibernate / JPA",
-        "REST API",
         "Maven",
         "Docker",
-        "Git"
+        "REST API"
     };
 
-    public void mission() {
-        System.out.println(
-            "Building reliable and meaningful software."
-        );
-    }
+    String motto = "Code. Learn. Build. Repeat.";
 }
 ```
 
-> Focused on backend development, software architecture, clean code and continuous improvement.
+- 💻 Interested in backend development and software engineering.
+- ☕ Working with Java and Spring Boot.
+- 🗄️ Learning database management and API development.
+- 🚀 Always improving my programming skills.
 
-## 02. TECHNOLOGY STACK
+## ⚡ Tech Stack
 
 <div align="center">
 
-### PROGRAMMING & FRAMEWORKS
+### Programming Languages & Frameworks
 
 <img src="https://skillicons.dev/icons?i=java,spring,hibernate&theme=dark" />
 
-### DATABASE & TOOLS
+### Database & Development Tools
 
 <img src="https://skillicons.dev/icons?i=postgres,maven,docker,git,github,idea&theme=dark" />
 
 </div>
 
-## 03. GITHUB STATISTICS
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MamadqodirovBekzodbek&show_icons=true&hide_border=true&bg_color=050505&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF&rank_icon=github"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=MamadqodirovBekzodbek&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MamadqodirovBekzodbek&layout=compact&hide_border=true&bg_color=050505&title_color=FFFFFF&text_color=AAAAAA"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MamadqodirovBekzodbek&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=MamadqodirovBekzodbek&theme=transparent&hide_border=true&ring=FFFFFF&fire=AAAAAA&currStreakLabel=FFFFFF&sideLabels=AAAAAA&dates=777777"/>
+<img src="https://streak-stats.demolab.com?user=MamadqodirovBekzodbek&theme=tokyonight&hide_border=true" />
 
 </div>
 
-## 04. CONTRIBUTION ACTIVITY
+## 📈 Contribution Graph
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MamadqodirovBekzodbek&bg_color=050505&color=FFFFFF&line=888888&point=FFFFFF&area=true&hide_border=true"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MamadqodirovBekzodbek&theme=tokyo-night&hide_border=true&area=true" />
 
 </div>
 
-## 05. PERSONAL PHILOSOPHY
+---
+
+## 🌙 A Reminder
 
 <div align="center">
 
@@ -96,7 +93,7 @@ public class Developer {
 
 *Allah does not burden a soul beyond that it can bear.*
 
-**— Qur'an 2:286**
+**Qur'an — Al-Baqarah 2:286**
 
 </div>
 
@@ -104,16 +101,16 @@ public class Developer {
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,100:252525&height=2&section=footer" width="100%"/>
+### 💙 Thanks for visiting my profile!
 
-**DISCIPLINE OVER MOTIVATION.**
-
-<sub>Designed & developed by Bekzodbek Mamadqodirov</sub>
+**Keep Learning. Keep Building. Keep Growing.**
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=MamadqodirovBekzodbek&style=flat-square&color=555555&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=MamadqodirovBekzodbek&style=for-the-badge&color=blue&label=PROFILE+VIEWS" />
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:404040,50:202020,100:090909&height=100&section=footer"/>
 
 </div>
-
-<!-- END OF README -->
